@@ -4,7 +4,7 @@ TPMS can be accessed at: http://torontopapermatching.org
 
 The URL is different from last year.
 
-You can follow instructions on the TPMS website to register an account and input or update your paper list.
+You can follow instructions on the TPMS website to register an account and input or update your paper list.  The `Login` and `Register` links are at the top left of the default page.
 
 ### Can you help me change my email address on CMT?
 
@@ -12,6 +12,8 @@ We cannot do this for you.  You can do it yourself easily:
 * log in to CMT: https://cmt.research.microsoft.com/ICML2017/
 * Click on your name in top right corner, then `Edit Contact Information`.
 * Enter your current password to confirm your identity, and your new email address.
+
+If you already have a separate account under the address that you want to use (so that CMT disallows you from changing the email addresses to each other), let us know and we will give reviewer role to the account you want to use.
 
 ### What are the key dates for reviewing process?
 
