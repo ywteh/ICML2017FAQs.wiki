@@ -1,3 +1,9 @@
+### What is the Toronto Paper Matching System (TPMS)?
+
+TPMS is a system developed by Laurent Charlin and Rich Zemel for automatically matching submissions and reviewers.  It is an integral part of ML conferences due to the growth in size in recent years, making manual assignments impractical.  TPMS uses topic models and collaborative filtering techniques to provide fine-grained recommendations, and provides higher quality automatic assignments than the default CMT system which only uses coarse-grained subject area information and noisy bidding information.
+
+TPMS can be accessed at: http://torontopapermatching.org
+
 ### How do I register with the Toronto Paper Matching System (TPMS)?
 
 TPMS can be accessed at: http://torontopapermatching.org
@@ -5,6 +11,8 @@ TPMS can be accessed at: http://torontopapermatching.org
 The URL is different from last year.
 
 You can follow instructions on the TPMS website to register an account and input or update your paper list.  The `Login` and `Register` links are at the top left of the default page.
+
+Please make sure that the email addresses you use to register with TPMS and with CMT are the same, as this is the way TPMS identifies CMT users.
 
 ### Can you help me change my email address on CMT?
 
