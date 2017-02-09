@@ -14,6 +14,10 @@ You can follow instructions on the TPMS website to register an account and input
 
 Please make sure that the email addresses you use to register with TPMS and with CMT are the same, as this is the way TPMS identifies CMT users.
 
+### Do I have to register with TPMS?
+
+Yes please.  If you don't, you end up with papers that are outside your area of expertise.
+
 ### Can you help me change my email address on CMT?
 
 We cannot do this for you.  You can do it yourself easily:
