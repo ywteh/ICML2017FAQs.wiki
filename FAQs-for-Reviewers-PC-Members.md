@@ -16,7 +16,7 @@ Please make sure that the email addresses you use to register with TPMS and with
 
 ### Do I have to register with TPMS?
 
-Yes please.  If you don't, you end up with papers that are outside your area of expertise.
+Yes please.  If you don't, there is a much higher chance you will end up with papers that are outside your area of expertise.
 
 ### Can you help me change my email address on CMT?
 
