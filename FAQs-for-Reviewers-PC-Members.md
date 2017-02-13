@@ -27,6 +27,12 @@ We cannot do this for you.  You can do it yourself easily:
 
 If you already have a separate account under the address that you want to use (so that CMT disallows you from changing the email addresses to each other), let us know and we will give reviewer role to the account you want to use.
 
+### When I try to change my email address as you suggested CMT says "Problems updating your email".  Help!
+
+This is likely because there was a separate account already registered with CMT under the other email address.  Try logging in (might require password reset) to the other account, changing _that_ email address, then change the email address of the original account to the desired new address.
+
+If the above does not success for you, please email icml2017pc@gmail.com and we are happy to help.
+
 ### What are the key dates for reviewing process?
 
 * Feb 24: Submission deadline
