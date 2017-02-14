@@ -29,7 +29,13 @@ If you already have a separate account under the address that you want to use (s
 
 ### When I try to change my email address as you suggested CMT says "Problems updating your email".  Help!
 
-This is likely because there was a separate account already registered with CMT under the other email address.  Try logging in (might require password reset) to the other account, changing _that_ email address, then change the email address of the original account to the desired new address.
+This is likely because there was a separate account already registered with CMT under the other email address. Lets say you have account associated with email address A, and want to change it to B. Follow the steps:
+
+1. Log in to CMT using email address B (might require password reset).
+1. Change the email address associated to that account to something else.
+1. Log out.
+1. Log in to CMT using email address A.
+1. Change the email address associated to that to B.
 
 If the above does not success for you, please email icml2017pc@gmail.com and we are happy to help.
 
