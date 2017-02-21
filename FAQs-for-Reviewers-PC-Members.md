@@ -18,6 +18,12 @@ Please make sure that the email addresses you use to register with TPMS and with
 
 Yes please.  If you don't, there is a much higher chance you will end up with papers that are outside your area of expertise.
 
+### How do I enter my reviewer information into CMT?
+
+* log in to CMT: https://cmt.research.microsoft.com/ICML2017/
+* Select Reviewer Role
+* You will see a red information banner at top of page asking you to enter Reviewer Type, Subject Area, and Conflict Domains.
+
 ### Can you help me change my email address on CMT?
 
 We cannot do this for you.  You can do it yourself easily:
