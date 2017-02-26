@@ -18,19 +18,29 @@ Thank you to all who submitted papers!
 
 ### Mar 6-10: paper assignments
 
-* We will automatically assign an AC and 2 reviewers per paper.
-* Unless otherwise requested, we will assign about 16 papers per AC, and 6 papers per reviewer.
-* ACs: Please check your assigned papers for clear anonymity and formatting violations.
-* ACs: Please make sure you are happy with your assigned papers.
-* ACs: Please make sure the 2 reviewers are appropriate; you can reassign reviewers if not.
-* ACs: Please assign a third reviewer for each paper.
+* We will initially assign an AC and 2 reviewers per paper.
+* Unless otherwise requested, we will assign about 15-18 papers per AC, and 5-6 papers per reviewer.
+
+For ACs:
+* Please check your assigned papers for clear anonymity and formatting violations.
+* Please make sure you are happy with your assigned papers.
+* Please make sure the 2 reviewers are appropriate; you can reassign reviewers if not.
+* Please assign a third reviewer for each paper.
 
 ### Mar 11-Apr 7: reviewing
+
+For ACs:
+* Please make sure all papers have all three reviews completed on time.
+* For each paper please write a tentative meta-review summarising your opinion based on the submission itself and the three received reviews. **This procedure differs from past years; we request meta-reviews before author feedback period.**
 
 ### Apr 14-19: author feedback
 
 ### Apr 8-26: discussion period
 
 ### Apr 27-May 3: finalise decisions
+
+For ACs:
+* Please use your judgement to make accept/reject decisions.
+* If you would like a second opinion on borderline or problematic papers, please let chairs know whether we should assign a second AC or discuss with you ourselves.
 
 ### May 12: notifications posted
