@@ -1,6 +1,6 @@
 ### Housekeeping
 
-* Emaill us: icml2017pc@gmail.com
+* Email us: icml2017pc@gmail.com
 * CMT: https://cmt.research.microsoft.com/ICML2017
 * TPMS: http://torontopapermatching.org
 * Please make sure email@msr-cmt.org is white-listed in your email client so that emails from CMT does not get sent to spam.
@@ -9,7 +9,7 @@
 
 Thank you to all who submitted papers!
 
-* Please give consent to use TPMS.
+* Please give consent to use TPMS. (Within CMT, please make sure the author console is selected in the top drop-down menu. You will then see a table with one row per submitted paper. TPMS consent status is shown, and can be edited, in the lower left of each row.)
 
 ### Feb 27-Mar 2: AC and reviewer bidding
 
