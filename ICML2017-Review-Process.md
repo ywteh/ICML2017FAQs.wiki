@@ -31,7 +31,7 @@ For ACs:
 
 For ACs:
 * Please make sure all papers have all three reviews completed on time.
-* For each paper please write a tentative meta-review summarising your opinion based on the submission itself and the three received reviews. **This procedure differs from past years; we request meta-reviews before author feedback period.**
+* For each paper please write a tentative meta-review summarising your opinion based on the submission itself and the three received reviews. **THIS PROCEDURE DIFFERS FROM PAST YEARS; we request meta-reviews before author feedback period.**
 
 ### Apr 14-19: author feedback
 
