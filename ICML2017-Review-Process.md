@@ -57,5 +57,7 @@ For ACs:
 For ACs:
 * Please use your judgement to make accept/reject decisions.
 * If you would like a second opinion on borderline or problematic papers, please let chairs know whether we should assign a second AC or discuss with you ourselves.
+* Use the "Paper Status" as the indicator of your recommendation (accept/reject/need attention)
+* For any submission that need attention, please contact the program chairs.
 
 ### May 12: notifications posted
