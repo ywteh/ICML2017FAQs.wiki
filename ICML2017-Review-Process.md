@@ -16,6 +16,12 @@ Thank you to all who submitted papers!
 * ACs: please bid positively on at least 30 papers.
 * Reviewers: please bid positively on at least 15 papers.
 
+How to bid?
+* Select `Reviewer role`
+* You should see links under `Manage Bids` where you can sort through submissions and view titles/abstracts.
+* Bid on papers by selecting papers by clicking checkboxes, then selecting the bid from range `not-willing` to `eager` at the top of the table.
+* Remember to **Save** by clicking on `Set Bids`.
+
 ### Mar 6-10: paper assignments
 
 * We will initially assign an AC and 2 reviewers per paper.
