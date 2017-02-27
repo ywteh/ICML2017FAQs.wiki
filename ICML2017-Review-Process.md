@@ -29,13 +29,28 @@ For ACs:
 
 ### Mar 11-Apr 7: reviewing
 
+For reviewers:
+* Please ensure that your review does not reveal your identity.
+* Please be cordial and fair and focus on an objective critique of each submission.
+
 For ACs:
 * Please make sure all papers have all three reviews completed on time.  **You should contact late reviewers urgently.**
+* You may also approach additional reviewers as needed, either from the pool of reviewers currently on CMT, or elsewhere.
 * For each paper please write a tentative meta-review summarising your opinion based on the submission itself and the three received reviews. **THIS PROCEDURE DIFFERS FROM PAST YEARS; we request meta-reviews before author feedback period.**
 
 ### Apr 14-19: author feedback
 
+
 ### Apr 8-26: discussion period
+
+For reviewers:
+* Please read through other reviews as well as author feedback, and update your own review if needed.
+* There is a discussion facility in CMT which you can use to raise issues or voice your opinions about the quality of the submission to discuss with reviewers and area chair.
+
+For ACs:
+* Please ensure that reviewers take into account author feedback.
+* Please direct discussion so that reviewers as much as possible come to a consensus.
+* Please update your own assessment of each submission as needed.
 
 ### Apr 27-May 3: finalise decisions
 
