@@ -27,11 +27,36 @@ How to bid?
 * We will initially assign an AC and 2 reviewers per paper.
 * Unless otherwise requested, we will assign about 15-18 papers per AC, and 5-6 papers per reviewer.
 
-For ACs:
+For ACs, when assigning reviewers:
 * Please check your assigned papers for clear anonymity and formatting violations.
 * Please make sure you are happy with your assigned papers.
 * Please make sure the 2 reviewers are appropriate; you can reassign reviewers if not.
 * Please assign a third reviewer for each paper.
+* Please do not go above 7 papers per reviewer.
+
+Considerations when assigning reviewers:
+* Make sure that each paper has at least one reviewer who is an expert in the topic.
+* Make sure that no paper is only reviewed by PhD students. There is a specific field in the assignment form indicating who is a PhD student.
+* Make sure there is a balance between more junior and more senior reviewers for each paper.
+* Make sure there is good diversity among the expertises of the reviewers.
+* Avoid obvious conflicts that are not detectable by CMT, e.g., advisor/advisee relationships.
+
+Instructions for how to add a third reviewer:
+* click on Manage Assignments, Bids and Conflicts
+* for each paper, look at the right of the screen
+* click on Edit Assignments
+* look below the yellow summary box
+* click on Show All Reviewers
+* find a reviewer from this list (all details are shown)
+* look at the right-most column called Assigned
+* CHECK the Assigned  box
+* click on Save Changes  (above the list of reviewers)
+
+Instructions for adjusting the other reviewers:
+* please use the same mechanics as above
+* simply UNCHECK the Assigned  box to remove a reviewer
+* remember to click Save Changes
+
 
 ### Mar 11-Apr 7: reviewing
 
