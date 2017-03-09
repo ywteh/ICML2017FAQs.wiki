@@ -33,6 +33,8 @@ For ACs, when assigning reviewers:
 * Please make sure the 2 reviewers are appropriate; you can reassign reviewers if not.
 * Please assign a third reviewer for each paper.
 * Please do not go above 7 papers per reviewer.
+* To add new reviewers into system: click on `Manage Reviewers` in Meta-Reviewer console, then `Add New Reviewer`.
+
 
 Considerations when assigning reviewers:
 * Make sure that each paper has at least one reviewer who is an expert in the topic.
