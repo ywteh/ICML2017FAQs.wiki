@@ -64,7 +64,8 @@ Instructions for adjusting the other reviewers:
 
 For reviewers:
 * Please ensure that your review does not reveal your identity.
-* Please be cordial and fair and focus on an objective critique of each submission.
+* Please be cordial and fair and focus on an objective and constructive critique of each submission.
+* Please provide evidence to support your claims, particularly if this is in disagreement with claims in submissions, e.g. by referencing published papers.
 
 For ACs:
 * Please make sure all papers have all three reviews completed on time.  **You should contact late reviewers urgently.**
