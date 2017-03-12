@@ -14,7 +14,6 @@ Thank you to all who submitted papers!
 ### Feb 27-Mar 2: AC and reviewer bidding
 
 * ACs: please bid positively on at least 30 papers.
-* Reviewers: please bid positively on at least 15 papers.
 
 How to bid?
 * Select `Reviewer role`
@@ -62,12 +61,6 @@ Instructions for adjusting the other reviewers:
 
 ### Mar 11-Apr 7: reviewing
 
-For reviewers:
-* Please ensure that your review does not reveal your identity.
-* Please be cordial and fair and focus on an objective and constructive critique of each submission.
-* Please provide evidence to support your claims, particularly if this is in disagreement with claims in submissions, e.g. by referencing published papers.
-
-For ACs:
 * Please make sure all papers have all three reviews completed on time.  **You should contact late reviewers urgently.**
 * You may also approach additional reviewers as needed, either from the pool of reviewers currently on CMT, or elsewhere.
 * For each paper please write a tentative meta-review summarising your opinion based on the submission itself and the three received reviews. **THIS PROCEDURE DIFFERS FROM PAST YEARS; we request meta-reviews before author feedback period.**
@@ -77,18 +70,12 @@ For ACs:
 
 ### Apr 8-26: discussion period
 
-For reviewers:
-* Please read through other reviews as well as author feedback, and update your own review if needed.
-* There is a discussion facility in CMT which you can use to raise issues or voice your opinions about the quality of the submission to discuss with reviewers and area chair.
-
-For ACs:
 * Please ensure that reviewers take into account author feedback.
 * Please direct discussion so that reviewers as much as possible come to a consensus.
 * Please update your own assessment of each submission as needed.
 
 ### Apr 27-May 3: finalise decisions
 
-For ACs:
 * Please use your judgement to make accept/reject decisions.
 * If you would like a second opinion on borderline or problematic papers, please let chairs know whether we should assign a second AC or discuss with you ourselves.
 * Use the "Paper Status" as the indicator of your recommendation (accept/reject/need attention)
