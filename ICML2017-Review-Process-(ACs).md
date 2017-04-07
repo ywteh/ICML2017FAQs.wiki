@@ -65,6 +65,9 @@ Instructions for adjusting the other reviewers:
 * You may also approach additional reviewers as needed, either from the pool of reviewers currently on CMT, or elsewhere.
 * For each paper please write a tentative meta-review summarising your opinion based on the submission itself and the three received reviews. **THIS PROCEDURE DIFFERS FROM PAST YEARS; we request meta-reviews before author feedback period.**
 
+What is the difference between a tentative or initial meta-review as opposed to the final one?
+* In the initial/tentative meta-review, you can ask questions of the authors, and be prepared to update your meta-review after the author feedback period.
+
 ### Apr 14-19: author feedback
 
 
