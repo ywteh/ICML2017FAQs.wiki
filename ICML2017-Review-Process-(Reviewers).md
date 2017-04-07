@@ -31,6 +31,9 @@ How to bid?
 * Please be cordial and fair and focus on an objective and constructive critique of each submission.
 * Please provide evidence to support your claims, particularly if this is in disagreement with claims in submissions, e.g. by referencing published papers.
 
+What does above average and below average mean?
+* We take both to mean average.  For above average, we take it to mean that if one were forced to make a decision about the paper whether to accept it at ICML, based solely on that criteria, would one accept it?
+
 
 ### Apr 14-19: author feedback
 
