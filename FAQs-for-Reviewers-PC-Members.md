@@ -45,6 +45,10 @@ This is likely because there was a separate account already registered with CMT 
 
 If the above does not success for you, please email icml2017pc@gmail.com and we are happy to help.
 
+### What do above and below average mean?
+
+We take both to mean average (not too bad, not great either).  The distinction is as follows: if one were forced to decide whether to accept that paper at ICML based solely on that criteria, would one accept it?
+
 ### What are the key dates for reviewing process?
 
 * Feb 24: Submission deadline
