@@ -40,6 +40,8 @@ What does above average and below average mean?
 
 ### Apr 8-26: discussion period
 
+**We will defer opening discussion period to Friday April 14, due to many late reviews.**
+
 * Please read through other reviews as well as author feedback, and update your own review if needed.
 * There is a discussion facility in CMT which you can use to raise issues or voice your opinions about the quality of the submission to discuss with reviewers and area chair.
 
