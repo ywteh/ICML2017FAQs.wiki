@@ -73,6 +73,8 @@ What is the difference between a tentative or initial meta-review as opposed to 
 
 ### Apr 8-26: discussion period
 
+**We will defer discussion period to Friday, April 14, as there are many late reviews.**
+
 * Please ensure that reviewers take into account author feedback.
 * Please direct discussion so that reviewers as much as possible come to a consensus.
 * Please update your own assessment of each submission as needed.
