@@ -58,6 +58,10 @@ Instructions for adjusting the other reviewers:
 * simply UNCHECK the Assigned  box to remove a reviewer
 * remember to click Save Changes
 
+Instructions for emergency reviews:
+* Please contact reviewers yourself before assigning them to get consent.  CMT does not contact reviewers on your behalf.
+* To assign them in CMT, do as above.  
+* If reviewer is not currently in CMT, please click 'Show All Reviewers', then 'Add New Reviewer' and follow instructions.
 
 ### Mar 11-Apr 7: reviewing
 
@@ -67,6 +71,8 @@ Instructions for adjusting the other reviewers:
 
 What is the difference between a tentative or initial meta-review as opposed to the final one?
 * In the initial/tentative meta-review, you can ask questions of the authors, and be prepared to update your meta-review after the author feedback period.
+
+
 
 ### Apr 14-19: author feedback
 
