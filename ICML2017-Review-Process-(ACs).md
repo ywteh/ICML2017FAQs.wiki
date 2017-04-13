@@ -72,6 +72,11 @@ Instructions for emergency reviews:
 What is the difference between a tentative or initial meta-review as opposed to the final one?
 * In the initial/tentative meta-review, you can ask questions of the authors, and be prepared to update your meta-review after the author feedback period.
 
+Will meta-reviews be visible to authors during feedback?
+* Only the detailed comments are visible during author feedback.
+* After decisions, the overall score will be made visible too.
+* No other questions are visible to either authors or reviewers.
+
 
 
 ### Apr 14-19: author feedback
