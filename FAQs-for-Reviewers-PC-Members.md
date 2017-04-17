@@ -55,7 +55,7 @@ We take both to mean average (not too bad, not great either).  The distinction i
 * Feb 27-Mar 2: AC and reviewer bidding
 * Mar 6-10: paper assignments
 * Mar 11-Apr 7: reviewing
-* Apr 14-19: author feedback
+* Apr 14-21: author feedback
 * Apr 8-26: discussion period
 * Apr 27-May 3: finalise decisions
 * May 12: notifications posted
